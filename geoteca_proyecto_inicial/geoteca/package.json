@@ -1,0 +1,15 @@
+{
+  "name": "geoteca-lgh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "@vercel/blob": "^1.1.1",
+    "bcryptjs": "^3.0.2",
+    "formidable": "^3.5.4"
+  }
+}
